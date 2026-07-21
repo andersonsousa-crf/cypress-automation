@@ -1,0 +1,9 @@
+node_modules/
+cypress.env.json
+
+# Logs
+npm-debug.log*
+
+# Cypress
+cypress/screenshots/
+cypress/videos/
